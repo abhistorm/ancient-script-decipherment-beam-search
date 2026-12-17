@@ -1,0 +1,608 @@
+{
+  "config": {
+    "language_seed": 7,
+    "vocabulary_size": 900,
+    "alphabet": "aeioubcdfgklmnprstvw",
+    "reference_corpus_chars": 80004,
+    "main_n_symbols": 60,
+    "main_train_chars_requested": 3000,
+    "heldout_chars_requested": 4000,
+    "glyph_cap_main": 7,
+    "lm_heldout_perplexity": 6.0536,
+    "expected_random_char_accuracy": 0.0764,
+    "main_train_chars_actual": 3003,
+    "main_allocation_glyphs_per_letter": {
+      "a": 7,
+      "e": 6,
+      "i": 5,
+      "o": 4,
+      "u": 3,
+      "b": 3,
+      "c": 1,
+      "d": 2,
+      "f": 2,
+      "g": 2,
+      "k": 3,
+      "l": 3,
+      "m": 3,
+      "n": 3,
+      "p": 2,
+      "r": 3,
+      "s": 2,
+      "t": 4,
+      "v": 1,
+      "w": 1
+    }
+  },
+  "true_key_objective": -5411.04,
+  "true_key_lm_score": -5397.51,
+  "annealing_restarts": {
+    "n_restarts": 6,
+    "iterations_per_restart": 25000,
+    "restart_char_accuracies": [
+      1.0,
+      0.3287,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "restart_objectives": [
+      -5411.04,
+      -6219.32,
+      -5411.04,
+      -5411.04,
+      -5411.04,
+      -5411.04
+    ],
+    "success_rate_char_acc_above_0.9": 0.8333
+  },
+  "methods_main": {
+    "frequency_baseline": {
+      "char_accuracy": 0.1398,
+      "word_accuracy": 0.0015,
+      "symbol_recovery": 0.1333,
+      "token_weighted_recovery": 0.1383,
+      "objective": -9547.53
+    },
+    "random_baseline": {
+      "char_accuracy": 0.1232,
+      "word_accuracy": 0.0044,
+      "symbol_recovery": 0.0833,
+      "token_weighted_recovery": 0.1263,
+      "objective": -9705.98
+    },
+    "em": {
+      "char_accuracy": 0.2492,
+      "word_accuracy": 0.0044,
+      "symbol_recovery": 0.2167,
+      "token_weighted_recovery": 0.2372,
+      "objective": -9389.02
+    },
+    "beam_search": {
+      "char_accuracy": 0.241,
+      "word_accuracy": 0.0276,
+      "symbol_recovery": 0.1833,
+      "token_weighted_recovery": 0.23,
+      "objective": -7002.87
+    },
+    "beam_plus_hill_climb": {
+      "char_accuracy": 1.0,
+      "word_accuracy": 1.0,
+      "symbol_recovery": 1.0,
+      "token_weighted_recovery": 1.0,
+      "objective": -5411.04
+    },
+    "annealing_restarts": {
+      "char_accuracy": 1.0,
+      "word_accuracy": 1.0,
+      "symbol_recovery": 1.0,
+      "token_weighted_recovery": 1.0,
+      "objective": -5411.04
+    }
+  },
+  "em_trace_expected_bigram_loglik_per_token": [
+    -3.3283,
+    -3.2859,
+    -3.2209,
+    -3.1411,
+    -3.0532,
+    -2.9632,
+    -2.8761,
+    -2.7959,
+    -2.7247,
+    -2.6633,
+    -2.6111,
+    -2.5672,
+    -2.5302,
+    -2.4989,
+    -2.472,
+    -2.4487,
+    -2.4283,
+    -2.4102,
+    -2.394,
+    -2.3794,
+    -2.3661,
+    -2.3541,
+    -2.3433,
+    -2.3334,
+    -2.3246,
+    -2.3167,
+    -2.3097,
+    -2.3035,
+    -2.2981,
+    -2.2934,
+    -2.2893,
+    -2.2858,
+    -2.2827,
+    -2.28,
+    -2.2777,
+    -2.2756,
+    -2.2738,
+    -2.2721,
+    -2.2706,
+    -2.2693,
+    -2.268,
+    -2.2668,
+    -2.2658,
+    -2.2647,
+    -2.2637,
+    -2.2628,
+    -2.262,
+    -2.2611,
+    -2.2604,
+    -2.2596,
+    -2.259,
+    -2.2583,
+    -2.2577,
+    -2.2572,
+    -2.2567,
+    -2.2562,
+    -2.2557,
+    -2.2553,
+    -2.2549,
+    -2.2545,
+    -2.2541,
+    -2.2538,
+    -2.2534,
+    -2.2531,
+    -2.2527,
+    -2.2524,
+    -2.2521,
+    -2.2517,
+    -2.2514,
+    -2.2511,
+    -2.2507,
+    -2.2503,
+    -2.25,
+    -2.2496,
+    -2.2492,
+    -2.2488,
+    -2.2484,
+    -2.248,
+    -2.2476,
+    -2.2472
+  ],
+  "example": {
+    "ciphertext_glyph_ids": "<17><26> <17><52><28><41><12><26> <32><11><17><57><39><29> <32><26> <07><11><47><09><14><45> <23><41> <17><45><55><04><17><44> <17><03><39><41> <20><18><25><53><21><29><23> <39><03><30> <54><09><17><11><49><33> <48><03><48>",
+    "decoded": "ka kanona bakotu ba cagiwe lo kegaki kito rupamul tit rikalo sisono pitiwal ma sapila bi sebigili reton mi digacebi nola me pegewenu bewaca pinige si raramola l",
+    "true_plaintext": "ka kanona bakotu ba cagiwe lo kegaki kito rupamul tit rikalo sisono pitiwal ma sapila bi sebigili reton mi digacebi nola me pegewenu bewaca pinige si raramola l"
+  },
+  "corpus_scaling_60_glyphs": [
+    {
+      "train_chars_requested": 400,
+      "mean_char_accuracy": 0.425,
+      "mean_word_accuracy": 0.0651,
+      "mean_symbol_recovery": 0.3584,
+      "mean_frequency_char_accuracy": 0.1136,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 0.3347,
+            "word_accuracy": 0.032,
+            "symbol_recovery": 0.3167,
+            "token_weighted_recovery": 0.3254
+          },
+          "frequency": {
+            "char_accuracy": 0.0337,
+            "word_accuracy": 0.0,
+            "symbol_recovery": 0.0333,
+            "token_weighted_recovery": 0.0325
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.5154,
+            "word_accuracy": 0.0982,
+            "symbol_recovery": 0.4,
+            "token_weighted_recovery": 0.5308
+          },
+          "frequency": {
+            "char_accuracy": 0.1935,
+            "word_accuracy": 0.0142,
+            "symbol_recovery": 0.1333,
+            "token_weighted_recovery": 0.217
+          }
+        }
+      ]
+    },
+    {
+      "train_chars_requested": 700,
+      "mean_char_accuracy": 0.5461,
+      "mean_word_accuracy": 0.3678,
+      "mean_symbol_recovery": 0.5,
+      "mean_frequency_char_accuracy": 0.164,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 0.1603,
+            "word_accuracy": 0.0087,
+            "symbol_recovery": 0.1333,
+            "token_weighted_recovery": 0.1724
+          },
+          "frequency": {
+            "char_accuracy": 0.1488,
+            "word_accuracy": 0.0044,
+            "symbol_recovery": 0.1167,
+            "token_weighted_recovery": 0.1362
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.9319,
+            "word_accuracy": 0.7269,
+            "symbol_recovery": 0.8667,
+            "token_weighted_recovery": 0.924
+          },
+          "frequency": {
+            "char_accuracy": 0.1793,
+            "word_accuracy": 0.0057,
+            "symbol_recovery": 0.1167,
+            "token_weighted_recovery": 0.1917
+          }
+        }
+      ]
+    },
+    {
+      "train_chars_requested": 1000,
+      "mean_char_accuracy": 0.9901,
+      "mean_word_accuracy": 0.9527,
+      "mean_symbol_recovery": 0.9833,
+      "mean_frequency_char_accuracy": 0.1726,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 0.9946,
+            "word_accuracy": 0.9738,
+            "symbol_recovery": 0.9833,
+            "token_weighted_recovery": 0.9941
+          },
+          "frequency": {
+            "char_accuracy": 0.1663,
+            "word_accuracy": 0.0044,
+            "symbol_recovery": 0.1,
+            "token_weighted_recovery": 0.1655
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.9855,
+            "word_accuracy": 0.9317,
+            "symbol_recovery": 0.9833,
+            "token_weighted_recovery": 0.9891
+          },
+          "frequency": {
+            "char_accuracy": 0.179,
+            "word_accuracy": 0.01,
+            "symbol_recovery": 0.1333,
+            "token_weighted_recovery": 0.193
+          }
+        }
+      ]
+    },
+    {
+      "train_chars_requested": 1500,
+      "mean_char_accuracy": 0.9825,
+      "mean_word_accuracy": 0.9186,
+      "mean_symbol_recovery": 0.975,
+      "mean_frequency_char_accuracy": 0.1366,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 0.9946,
+            "word_accuracy": 0.9738,
+            "symbol_recovery": 0.9833,
+            "token_weighted_recovery": 0.9952
+          },
+          "frequency": {
+            "char_accuracy": 0.1061,
+            "word_accuracy": 0.0015,
+            "symbol_recovery": 0.0833,
+            "token_weighted_recovery": 0.0891
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.9703,
+            "word_accuracy": 0.8634,
+            "symbol_recovery": 0.9667,
+            "token_weighted_recovery": 0.9807
+          },
+          "frequency": {
+            "char_accuracy": 0.1672,
+            "word_accuracy": 0.0128,
+            "symbol_recovery": 0.1,
+            "token_weighted_recovery": 0.1651
+          }
+        }
+      ]
+    },
+    {
+      "train_chars_requested": 2200,
+      "mean_char_accuracy": 1.0,
+      "mean_word_accuracy": 1.0,
+      "mean_symbol_recovery": 1.0,
+      "mean_frequency_char_accuracy": 0.1804,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.1564,
+            "word_accuracy": 0.0044,
+            "symbol_recovery": 0.1167,
+            "token_weighted_recovery": 0.1497
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.2044,
+            "word_accuracy": 0.0014,
+            "symbol_recovery": 0.1167,
+            "token_weighted_recovery": 0.1967
+          }
+        }
+      ]
+    },
+    {
+      "train_chars_requested": 3000,
+      "mean_char_accuracy": 1.0,
+      "mean_word_accuracy": 1.0,
+      "mean_symbol_recovery": 1.0,
+      "mean_frequency_char_accuracy": 0.1593,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.1398,
+            "word_accuracy": 0.0015,
+            "symbol_recovery": 0.1333,
+            "token_weighted_recovery": 0.1383
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.1787,
+            "word_accuracy": 0.0014,
+            "symbol_recovery": 0.1167,
+            "token_weighted_recovery": 0.1812
+          }
+        }
+      ]
+    }
+  ],
+  "homophony_scaling_2000_chars": [
+    {
+      "n_symbols": 20,
+      "train_chars_requested": 2000,
+      "mean_char_accuracy": 1.0,
+      "mean_word_accuracy": 1.0,
+      "mean_symbol_recovery": 1.0,
+      "mean_frequency_char_accuracy": 0.6108,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.624,
+            "word_accuracy": 0.0959,
+            "symbol_recovery": 0.45,
+            "token_weighted_recovery": 0.6119
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.5975,
+            "word_accuracy": 0.0725,
+            "symbol_recovery": 0.55,
+            "token_weighted_recovery": 0.5937
+          }
+        }
+      ]
+    },
+    {
+      "n_symbols": 40,
+      "train_chars_requested": 2000,
+      "mean_char_accuracy": 1.0,
+      "mean_word_accuracy": 1.0,
+      "mean_symbol_recovery": 1.0,
+      "mean_frequency_char_accuracy": 0.1648,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.1757,
+            "word_accuracy": 0.0058,
+            "symbol_recovery": 0.1,
+            "token_weighted_recovery": 0.1642
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.1538,
+            "word_accuracy": 0.0,
+            "symbol_recovery": 0.1,
+            "token_weighted_recovery": 0.151
+          }
+        }
+      ]
+    },
+    {
+      "n_symbols": 60,
+      "train_chars_requested": 2000,
+      "mean_char_accuracy": 0.9928,
+      "mean_word_accuracy": 0.9658,
+      "mean_symbol_recovery": 0.9916,
+      "mean_frequency_char_accuracy": 0.1739,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 1.0,
+            "word_accuracy": 1.0,
+            "symbol_recovery": 1.0,
+            "token_weighted_recovery": 1.0
+          },
+          "frequency": {
+            "char_accuracy": 0.1374,
+            "word_accuracy": 0.0087,
+            "symbol_recovery": 0.1,
+            "token_weighted_recovery": 0.1243
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.9855,
+            "word_accuracy": 0.9317,
+            "symbol_recovery": 0.9833,
+            "token_weighted_recovery": 0.9867
+          },
+          "frequency": {
+            "char_accuracy": 0.2105,
+            "word_accuracy": 0.0085,
+            "symbol_recovery": 0.1333,
+            "token_weighted_recovery": 0.1971
+          }
+        }
+      ]
+    },
+    {
+      "n_symbols": 90,
+      "train_chars_requested": 2000,
+      "mean_char_accuracy": 0.6983,
+      "mean_word_accuracy": 0.436,
+      "mean_symbol_recovery": 0.6556,
+      "mean_frequency_char_accuracy": 0.1364,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 0.4423,
+            "word_accuracy": 0.0625,
+            "symbol_recovery": 0.4111,
+            "token_weighted_recovery": 0.446
+          },
+          "frequency": {
+            "char_accuracy": 0.1223,
+            "word_accuracy": 0.0,
+            "symbol_recovery": 0.0778,
+            "token_weighted_recovery": 0.1183
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.9543,
+            "word_accuracy": 0.8094,
+            "symbol_recovery": 0.9,
+            "token_weighted_recovery": 0.9624
+          },
+          "frequency": {
+            "char_accuracy": 0.1505,
+            "word_accuracy": 0.0,
+            "symbol_recovery": 0.0889,
+            "token_weighted_recovery": 0.1595
+          }
+        }
+      ]
+    },
+    {
+      "n_symbols": 120,
+      "train_chars_requested": 2000,
+      "mean_char_accuracy": 0.5629,
+      "mean_word_accuracy": 0.436,
+      "mean_symbol_recovery": 0.525,
+      "mean_frequency_char_accuracy": 0.1265,
+      "per_seed": [
+        {
+          "annealing": {
+            "char_accuracy": 0.1558,
+            "word_accuracy": 0.0029,
+            "symbol_recovery": 0.1583,
+            "token_weighted_recovery": 0.1551
+          },
+          "frequency": {
+            "char_accuracy": 0.1374,
+            "word_accuracy": 0.0044,
+            "symbol_recovery": 0.1083,
+            "token_weighted_recovery": 0.1346
+          }
+        },
+        {
+          "annealing": {
+            "char_accuracy": 0.97,
+            "word_accuracy": 0.8691,
+            "symbol_recovery": 0.8917,
+            "token_weighted_recovery": 0.9733
+          },
+          "frequency": {
+            "char_accuracy": 0.1157,
+            "word_accuracy": 0.0,
+            "symbol_recovery": 0.0667,
+            "token_weighted_recovery": 0.1273
+          }
+        }
+      ]
+    }
+  ],
+  "runtime_seconds": 197.7
+}
